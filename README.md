@@ -10,4 +10,5 @@ C
 
 ## How to Run
 gcc stadium_ticket.c -o ticket
+
 ./ticket
